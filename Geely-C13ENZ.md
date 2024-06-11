@@ -1,5 +1,3 @@
-# Geely C13ENZ
-
 ## Introduction
 
 The C13ENZ is the replacement Kinetic has chosen after the cancellation of the CRRC order.
