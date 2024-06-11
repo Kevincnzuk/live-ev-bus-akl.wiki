@@ -45,7 +45,7 @@ Counted within Auckland only.
     </tr>
     <tr>
         <td>Max Speed</td>
-        <td>80km/h (prev. 70)</td>
+        <td>80km/h (70km/h before OTA)</td>
     </tr>
     <tr>
         <td>Motor</td>
@@ -59,20 +59,28 @@ Counted within Auckland only.
 
 ## History
 
+> This modal was launched 3 years before this site was established. Some timelines may be missing or incorrect.
+
 - 2021
     - November 9th - [Auckland Transport confirmed the 152 order](https://at.govt.nz/about-us/news-events/australasia-s-biggest-ever-electric-bus-order-will-remove-10-000-tonnes-of-emissions-annually) to CRRC will contribute to the AT Metro network, in collaboration with New Zealand Bus (owned by Next Capital at the time of announcement).
+- 2022
+    - November 13th - The Panmure patch (#5752 - #5786) begin operation.
+- 2023
+    - September 3rd - The New Lynn patch (#5800 - #5842) begin operation.
+- 2024
+    - March 8th - `PMK53` (owned by Auckland Transport) is shifted to Tranzurban as #3897.
 
 ## Gallery
 
 <table>
-    <tr><th></th><th></th></tr>
+    <tr><th colspan="2">Kinetic</th></tr>
     <tr>
         <td>
-            <img src="20230928-NB5776.jpg" width="450" alt=""/>
+            <img src="https://github.com/Kevincnzuk/live-ev-bus-akl/assets/91701379/5580e66d-b81d-4eb9-8d12-502145b49639" width="450" alt="NB5776"/>
             <p>NB5776, 28 September 2023 by Kevin C</p>
         </td>
         <td>
-            <img src="20240514-NB5836.jpg" width="450" alt="Kinetic NB5836"/>
+            <img src="https://github.com/Kevincnzuk/live-ev-bus-akl/assets/91701379/4dcd5710-1bd9-490d-8b23-2a7fd4fc962c" width="450" alt="NB5836"/>
             <p>NB5836, 14 May 2024 by Kevin C</p>
         </td>
     </tr>
