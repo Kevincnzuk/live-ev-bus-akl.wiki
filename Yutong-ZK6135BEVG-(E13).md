@@ -1,6 +1,6 @@
 ## Introduction
 
-The Yutong ZK6135BEVG (E13) is one of the most popular tag-axle electric buses used in Auckland, also one of the highest ranked.
+The Yutong ZK6135BEVG (E13) is one of the most popular tag-axle electric buses used in Auckland and is ranked among the highest.
 
 ## Ownership
 
@@ -37,7 +37,7 @@ Counted within Auckland only.
 
 ## History
 
-> This modal was launched 4 years before this site establish. Some timelines may be missing or incorrect.
+> This modal was launched 4 years before this site was established. Some timelines may be missing or incorrect.
 
 - 2020
   - November unknown, Howick & Eastern #600 begin operation on routes `70` and `72`.
