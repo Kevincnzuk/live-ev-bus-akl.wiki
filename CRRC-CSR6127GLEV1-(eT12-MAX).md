@@ -1,7 +1,6 @@
 ## Introduction
 
-The CRRC CSR6127GLEV1 (eT12 MAX) is the first mass order from Next Capital to New Zealand Bus. Currently used in
-both Panmure and New Lynn depot, as well as 51 in Wellington.
+The CRRC CSR6127GLEV1 (eT12 MAX) is the first mass order from Next Capital to New Zealand Bus. Currently used in both Panmure and New Lynn depot, as well as 51 in Wellington.
 
 ## Ownership
 
@@ -15,7 +14,12 @@ Counted within Auckland only.
     </tr>
     <tr>
         <td>Kinetic</td>
-        <td>#N5400</td>
+        <td>#N5752 - #N5786, #N5800 - #N5842</td>
+        <td>78</td>
+    </tr>
+    <tr>
+        <td>Tranzurban</td>
+        <td>#3897</td>
         <td>1</td>
     </tr>
 </table>
@@ -33,32 +37,43 @@ Counted within Auckland only.
     </tr>
     <tr>
         <td>Modal</td>
-        <td>CSR6120GLEVD1</td>
+        <td>CSR6127GLEV1</td>
     </tr>
     <tr>
         <td>Dimensions</td>
-        <td>12000 × 2550 × 4250</td>
+        <td>12700 × 2550 × 3300</td>
     </tr>
     <tr>
         <td>Max Speed</td>
-        <td>90km/h</td>
+        <td>80km/h (prev. 70)</td>
     </tr>
     <tr>
         <td>Motor</td>
-        <td>TZ400XS21A (350kW)</td>
+        <td>TZ400XS021 (240kW)</td>
     </tr>
     <tr>
         <td>G.V.W.</td>
-        <td>24320</td>
+        <td>21350</td>
     </tr>
 </table>
 
 ## History
 
-- 2024
-    - September 8th - [First time spotted on road](https://www.instagram.com/p/Cw6baj0Pix8).
-    - March 20th - [First media release](https://www.1news.co.nz/2024/03/20/aucklands-first-electric-double-decker-bus-rolls-on-busy-route/).
-    - April 4th - First day in service on route `18` and `25`.
+- 2021
+    - November 9th - [Auckland Transport confirmed the 152 order](https://at.govt.nz/about-us/news-events/australasia-s-biggest-ever-electric-bus-order-will-remove-10-000-tonnes-of-emissions-annually) to CRRC will contribute to the AT Metro network, in collaboration with New Zealand Bus (owned by Next Capital at the time of announcement).
 
 ## Gallery
 
+<table>
+    <tr><th></th><th></th></tr>
+    <tr>
+        <td>
+            <img src="20230928-NB5776.jpg" width="450" alt=""/>
+            <p>NB5776, 28 September 2023 by Kevin C</p>
+        </td>
+        <td>
+            <img src="20240514-NB5836.jpg" width="450" alt="Kinetic NB5836"/>
+            <p>NB5836, 14 May 2024 by Kevin C</p>
+        </td>
+    </tr>
+</table>
