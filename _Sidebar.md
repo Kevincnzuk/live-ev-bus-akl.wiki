@@ -1,4 +1,6 @@
-# Single Decker
+# Navigation
+
+## Single Decker
 
 - ADL (BYD chassis)
    - Enviro 200 EV (D8UR)
@@ -17,12 +19,12 @@
 - Zemtec
    - E-City
 
-# Double Decker
+## Double Decker
 
 - CRRC
    - [CSR6120GLEVD1 (eT12 MAX)](https://github.com/Kevincnzuk/live-ev-bus-akl/wiki/CRRC-CSR6120GLEVD1-(eT12-MAX))
 
-# Hydrogen
+## Hydrogen
 
 - GBV
    - G2-FC
