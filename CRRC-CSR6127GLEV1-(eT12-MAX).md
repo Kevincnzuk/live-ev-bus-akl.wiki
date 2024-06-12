@@ -64,9 +64,9 @@ Counted within Auckland only.
 - 2021
     - November 9th - [Auckland Transport confirmed the 152 order](https://at.govt.nz/about-us/news-events/australasia-s-biggest-ever-electric-bus-order-will-remove-10-000-tonnes-of-emissions-annually) to CRRC will contribute to the AT Metro network, in collaboration with New Zealand Bus (owned by Next Capital at the time of announcement).
 - 2022
-    - November 13th - The Panmure patch (#5752 - #5786) begin operation.
+    - November 13th - The Panmure patch (#N5752 - #N5786) begin operation.
 - 2023
-    - September 3rd - The New Lynn patch (#5800 - #5842) begin operation.
+    - September 3rd - The New Lynn patch (#N5800 - #N5842) begin operation.
 - 2024
     - March 8th - `PMK53` (owned by Auckland Transport) is shifted to Tranzurban as #3897.
 
