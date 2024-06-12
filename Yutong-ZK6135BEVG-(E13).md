@@ -41,6 +41,8 @@ Counted within Auckland only.
 
 - 2020
   - November unknown, Howick & Eastern #600 begin operation on routes `70` and `72`.
+- 2023
+  - February 27th - Transdev [released the news of three new E13s (#605, #606, #607) are joining the H&E fleet.](https://www.transdev.com.au/news-en/three-new-electric-buses-for-auckland-fleet/)
 - 2024
   - February 16th - Ritchies #4020 - #4022 was first seen operating on route `33`.
   - March 8th - Howick & Eastern #600 (`NCY340`, owned by Auckland Transport) is shifted to Tranzurban as #3898.
