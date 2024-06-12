@@ -54,6 +54,9 @@ Counted within Auckland only.
 
 ## History
 
-> This modal was launched 3 years before this site was established. Some timelines may be missing or incorrect.
+> This modal was launched 5 years before this site was established. Some timelines may be missing or incorrect.
+
+- 2019
+  - April 8th - [Auckland Transport Twitter account](https://x.com/AklTransport/status/1115065492757196800) released the trail bus `LYY893` on a durability test run.
 
 ## Gallery
