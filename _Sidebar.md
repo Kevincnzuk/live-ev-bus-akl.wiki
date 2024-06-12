@@ -1,5 +1,7 @@
 # Navigation
 
+[Home](https://github.com/Kevincnzuk/live-ev-bus-akl/wiki)
+
 ## Single Decker
 
 - ADL (BYD chassis)
