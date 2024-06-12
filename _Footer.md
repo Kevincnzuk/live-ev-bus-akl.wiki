@@ -1,8 +1,8 @@
 ### Acknowledgments
 
-Images of vehicles are <u>**All Rights Reserved**</u> by their photographers.
+Images of vehicles are **All Rights Reserved** by their photographers.
 
-Referenced materials are <u>**All Rights Reserved**</u> by their authors.
+Referenced materials are **All Rights Reserved** by their authors.
 
 All other content on this page is licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
 
