@@ -4,7 +4,7 @@ Images of vehicles are <u>**All Rights Reserved**</u> by their photographers.
 
 Referenced materials are <u>**All Rights Reserved**</u> by their authors.
 
-All other content on this page is marked with [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ![CC](https://mirrors.creativecommons.org/presskit/icons/cc.svg) ![0](https://mirrors.creativecommons.org/presskit/icons/zero.svg).
+All other content on this page is licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
 
 ### Disclaimer
 
