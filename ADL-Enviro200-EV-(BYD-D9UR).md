@@ -54,6 +54,6 @@ Counted within Auckland only.
 
 ## History
 
-> This modal was launched 6 years before this site establish. Some timelines may be missing or incorrect.
+> This modal was launched 6 years before this site was established. Some timelines may be missing or incorrect.
 
 ## Gallery
