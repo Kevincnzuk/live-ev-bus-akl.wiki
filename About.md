@@ -1,1 +1,1 @@
-About us? TC;DR (too long, didn't write).
+About us? TL;DR (too long, didn't write).
