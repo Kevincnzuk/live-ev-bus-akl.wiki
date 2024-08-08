@@ -14,8 +14,8 @@ Counted within Auckland only.
     </tr>
     <tr>
         <td>Kinetic</td>
-        <td>#N5900 - #N5930, #N5933, #5935 - #N5941</td>
-        <td>39</td>
+        <td>#N5900 - #N5941</td>
+        <td>42</td>
     </tr>
 </table>
 
