@@ -44,11 +44,11 @@ Counted within Auckland only.
             <tr>
                 <td>
                     <img src="20240514-NB5836.jpg" width="450" alt="Kinetic NB5916"/>
-                    <p>NB5916, 31 May 2024 by Neo W</p>
+                    <p></p>
                 </td>
                 <td>
                     <!--img src="" width="450" alt=""/>
-                    <p></p-->
+                    <p></p>
                 </td>
             </tr>
         </table>
