@@ -9,7 +9,7 @@
    - [Enviro200 EV (D9UR)](https://github.com/Kevincnzuk/live-ev-bus-akl/wiki/ADL-Enviro200-EV-(BYD-D9UR))
    - [Enviro200 XLB EV (K9)](https://github.com/Kevincnzuk/live-ev-bus-akl/wiki/ADL-Enviro200-XLB-EV-(BYD-K9))
 - ADL
-   - [Enviro 100 EV](https://github.com/Kevincnzuk/live-ev-bus-akl/wiki/ADL-Enviro100-EV)
+   - [Enviro100 EV](https://github.com/Kevincnzuk/live-ev-bus-akl/wiki/ADL-Enviro100-EV)
 - CRRC
    - [CSR6113GLEV4 (eS12 MAX)](https://github.com/Kevincnzuk/live-ev-bus-akl/wiki/CRRC-CSR6113GLEV4-(eS12-MAX))
    - [CSR6115GLEV1 (eS11 MAX)](https://github.com/Kevincnzuk/live-ev-bus-akl/wiki/CRRC-CSR6115GLEV1-(eS11-MAX))
