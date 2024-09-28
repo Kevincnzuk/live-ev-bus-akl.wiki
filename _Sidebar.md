@@ -26,7 +26,7 @@
 ## Double Decker
 
 - CRRC
-   - [CSR6120GLEVD1 (eT12 MAX)](https://github.com/Kevincnzuk/live-ev-bus-akl/wiki/CRRC-CSR6120GLEVD1-(eT12-MAX))
+   - [CSR6120GLEVD1 (eD12 MAX)](https://github.com/Kevincnzuk/live-ev-bus-akl/wiki/CRRC-CSR6120GLEVD1-(eD12-MAX))
 
 ## Hydrogen
 
