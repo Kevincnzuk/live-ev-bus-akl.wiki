@@ -1,6 +1,6 @@
 ## Introduction
 
-The CRRC CSR6120GLEVD1 (eT12 MAX) is the first fully-electric double-decker for the Auckland Transport network (excluding #3501 from Tranzurban).
+The CRRC CSR6120GLEVD1 (eD12 MAX) is the first fully-electric double-decker for the Auckland Transport network (excluding #3501 from Tranzurban).
 
 ## Ownership
 
