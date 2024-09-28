@@ -1,7 +1,5 @@
 ## Introduction
 
-> This model has not yet been delivered to New Zealand.
-
 None.
 
 ## Ownership
@@ -30,11 +28,11 @@ Counted within Auckland only.
     </tr>
     <tr>
         <td>Manufacture</td>
-        <td></td>
+        <td>Alexander Dennis Limited</td>
     </tr>
     <tr>
         <td>Modal</td>
-        <td></td>
+        <td>Enviro 100EV</td>
     </tr>
     <tr>
         <td>Dimensions</td>
@@ -50,7 +48,7 @@ Counted within Auckland only.
     </tr>
     <tr>
         <td>G.V.W.</td>
-        <td></td>
+        <td>12250 kg</td>
     </tr>
 </table>
 
