@@ -17,6 +17,11 @@ Counted within Auckland only.
         <td>#N5400</td>
         <td>1</td>
     </tr>
+    <tr>
+        <td>Tranzurban</td>
+        <td>TBA</td>
+        <td>TBA</td>
+    </tr>
 </table>
 
 ## Table of Configuration
@@ -54,10 +59,12 @@ Counted within Auckland only.
 
 ## History
 
-- 2024
+- 2023
     - September 8th - [First time spotted on road](https://www.instagram.com/p/Cw6baj0Pix8).
+- 2024
     - March 20th - [First media release](https://www.1news.co.nz/2024/03/20/aucklands-first-electric-double-decker-bus-rolls-on-busy-route/).
     - April 4th - First day in service on route `18` and `25`.
+    - September 27th - Possible Tranzurban order for this model spotted in Hong Kong ([Source](https://www.instagram.com/p/DAXik-UoLON/))
 
 ## Gallery
 
