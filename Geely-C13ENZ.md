@@ -22,7 +22,34 @@ Counted within Auckland only.
 ## Table of Configuration
 
 <table>
-    
+    <tr>
+        <th>Key</th>
+        <th>Value</th>
+    </tr>
+    <tr>
+        <td>Manufacture</td>
+        <td>Geely Sichuan Commercial Vehicle Co., Ltd.</td>
+    </tr>
+    <tr>
+        <td>Modal</td>
+        <td>C13E NZ</td>
+    </tr>
+    <tr>
+        <td>Dimensions</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Max Speed</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Motor</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>G.V.W.</td>
+        <td></td>
+    </tr>
 </table>
 
 ## History
@@ -47,8 +74,8 @@ Counted within Auckland only.
                     <p></p>
                 </td>
                 <td>
-                    <!--img src="" width="450" alt=""/>
-                    <p></p>
+                    <!--img src="https://github.com/user-attachments/assets/c3bb399e-35d9-4177-96ca-b3569b948d08.jpg" width="450" alt=""/>
+                    <p>Kinetic #N5912</p>
                 </td>
             </tr>
         </table>
